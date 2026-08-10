@@ -1,0 +1,459 @@
+/* ===================================
+   GOOGLE FONT
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===================================
+   RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===================================
+   BODY
+=================================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    background:linear-gradient(135deg,#0f172a,#1d4ed8);
+
+}
+
+/* ===================================
+   CONTAINER
+=================================== */
+
+.container{
+
+    width:100%;
+    max-width:420px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:35px;
+
+    backdrop-filter:blur(15px);
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+}
+
+/* ===================================
+   LOGO
+=================================== */
+
+.logo{
+
+    width:120px;
+    height:120px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#3b82f6,#60a5fa);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:65px;
+
+    box-shadow:0 12px 25px rgba(59,130,246,.45);
+
+}
+
+/* ===================================
+   TITLE
+=================================== */
+
+h1{
+
+    margin-top:25px;
+
+    color:#fff;
+
+    font-size:48px;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+}
+
+.subtitle{
+
+    margin-top:15px;
+
+    color:#dbeafe;
+
+    font-size:20px;
+
+}
+
+/* ===================================
+   BUTTONS
+=================================== */
+
+.btn{
+
+    display:block;
+
+    text-decoration:none;
+
+    margin-top:28px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    color:#fff;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.admin-btn{
+
+    background:linear-gradient(90deg,#1565c0,#1e88e5);
+
+}
+
+.user-btn{
+
+    background:linear-gradient(90deg,#1e88e5,#42a5f5);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+
+}
+
+/* ===================================
+   FEATURES
+=================================== */
+
+.features{
+
+    margin-top:35px;
+
+    text-align:left;
+
+    color:#fff;
+
+    font-size:20px;
+
+    line-height:1.9;
+
+}
+
+/* ===================================
+   LINE
+=================================== */
+
+hr{
+
+    margin:35px 0;
+
+    border:none;
+
+    height:1px;
+
+    background:rgba(255,255,255,.2);
+
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+.footer h2{
+
+    color:#fff;
+
+    font-size:40px;
+
+    margin-bottom:12px;
+
+}
+
+.footer p{
+
+    color:#dbeafe;
+
+    font-size:18px;
+
+    margin-top:6px;
+
+}
+
+.footer strong{
+
+    color:#fff;
+
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media(max-width:480px){
+
+.logo{
+
+    width:100px;
+    height:100px;
+
+    font-size:55px;
+
+}
+
+h1{
+
+    font-size:40px;
+
+}
+
+.subtitle{
+
+    font-size:18px;
+
+}
+
+.btn{
+
+    font-size:22px;
+
+    padding:16px;
+
+}
+
+.features{
+
+    font-size:18px;
+
+}
+
+.footer h2{
+
+    font-size:32px;
+
+}
+
+}
+
+/* ===================================
+   ADMIN LOGIN
+=================================== */
+
+.login-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+.login-card{
+
+    width:100%;
+    max-width:420px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+}
+
+.login-icon{
+
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+    font-size:45px;
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+}
+
+.login-card h1{
+
+    color:#fff;
+
+    font-size:34px;
+
+    margin-bottom:10px;
+
+}
+
+.login-subtitle{
+
+    color:#dbeafe;
+
+    margin-bottom:30px;
+
+    font-size:16px;
+
+}
+
+.input-group{
+
+    text-align:left;
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    color:#fff;
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+}
+
+.input-group input::placeholder{
+
+    color:#d1d5db;
+
+}
+
+.login-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(90deg,#2563eb,#3b82f6);
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.4);
+
+}
+
+.back-btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+}
+
+.back-btn:hover{
+
+    text-decoration:underline;
+
+}

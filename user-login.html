@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Login</title>
+
+<link rel="stylesheet" href="user-login.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Logo -->
+
+    <div class="logo">
+
+        <i class="fa-solid fa-images"></i>
+
+    </div>
+
+    <!-- Title -->
+
+    <h1>Photo Gallery</h1>
+
+    <p class="subtitle">
+
+        Login to explore beautiful photos
+
+    </p>
+
+    <!-- Login Card -->
+
+    <div class="login-card">
+
+        <!-- Mobile Section -->
+
+        <div id="mobileSection">
+
+            <h2>User Login</h2>
+
+            <p>
+
+                Enter your mobile number
+
+            </p>
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    maxlength="10"
+                    placeholder="Enter Mobile Number">
+
+            </div>
+
+            <button
+                id="sendOtpBtn"
+                class="btn">
+
+               Send Captcha
+
+            </button>
+
+        </div>
+
+        <!-- OTP Section -->
+
+        <div id="otpSection" style="display:none;">
+
+            <h2>Verify Captcha</h2>
+
+            <p>
+
+               Captcha is:
+
+ <strong id="generatedOtp">------</strong>
+
+            </p>
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="number"
+                    id="otp"
+                    maxlength="4"
+                    placeholder="Enter Captcha">
+
+            </div>
+
+            <button
+                id="verifyOtpBtn"
+                class="btn">
+
+                Verify Captcha
+
+            </button>
+
+            <button
+                id="resendOtpBtn"
+                class="btn"
+                style="margin-top:15px;background:#64748b;">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Generate New Captcha
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Back Button -->
+
+    <a
+        href="index.html"
+        class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back to Home
+
+    </a>
+
+</div>
+
+<script src="user-login.js"></script>
+
+</body>
+
+</html>

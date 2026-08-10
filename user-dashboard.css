@@ -1,0 +1,732 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f4f7ff;
+
+    color:#1e293b;
+
+    min-height:100vh;
+
+    padding-bottom:90px;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    color:#fff;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-radius:0 0 25px 25px;
+
+    box-shadow:0 8px 25px rgba(37,99,235,.25);
+
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.profile-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.2);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:26px;
+
+}
+
+.profile h2{
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.profile p{
+
+    margin-top:4px;
+
+    color:#dbeafe;
+
+    font-size:14px;
+
+}
+
+#logoutBtn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+#logoutBtn:hover{
+
+    background:#fff;
+
+    color:#2563eb;
+
+}
+
+/* ==========================================
+   SEARCH BOX
+========================================== */
+
+.search-box{
+
+    margin:20px;
+
+    background:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:15px 18px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.search-box i{
+
+    color:#2563eb;
+
+    font-size:18px;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    padding-left:12px;
+
+    font-size:16px;
+
+    background:transparent;
+
+}
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    padding:0 20px;
+
+}
+
+.card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:22px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+
+}
+
+.card i{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#eaf2ff;
+
+    color:#2563eb;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:auto;
+
+    font-size:28px;
+
+}
+
+.card h2{
+
+    margin-top:15px;
+
+    font-size:32px;
+
+    color:#2563eb;
+
+}
+
+.card p{
+
+    margin-top:8px;
+
+    color:#64748b;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   CATEGORIES
+========================================== */
+
+.categories{
+
+    margin:30px 20px;
+
+}
+
+.categories h3{
+
+    font-size:22px;
+
+    margin-bottom:18px;
+
+    color:#1e293b;
+
+}
+
+.category-list{
+
+    display:flex;
+
+    gap:12px;
+
+    overflow-x:auto;
+
+    padding-bottom:10px;
+
+    scrollbar-width:none;
+
+}
+
+.category-list::-webkit-scrollbar{
+
+    display:none;
+
+}
+
+.category-btn{
+
+    border:none;
+
+    background:#fff;
+
+    color:#2563eb;
+
+    padding:14px 22px;
+
+    border-radius:30px;
+
+    white-space:nowrap;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.category-btn:hover{
+
+    background:#2563eb;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   LATEST PHOTOS
+========================================== */
+
+.latest{
+
+    margin:30px 20px;
+
+}
+
+.section-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.section-title h3{
+
+    font-size:22px;
+
+    color:#1e293b;
+
+}
+
+.section-title a{
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   PHOTO GRID
+========================================== */
+
+.photo-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(170px,1fr));
+
+    gap:18px;
+
+}
+
+/* ==========================================
+   PHOTO CARD
+========================================== */
+
+.photo-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.photo-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.photo-card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+}
+
+.photo-info{
+
+    padding:15px;
+
+}
+
+.photo-info h4{
+
+    font-size:17px;
+
+    color:#1e293b;
+
+    margin-bottom:8px;
+
+}
+
+.photo-category{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    margin-bottom:12px;
+
+}
+
+.photo-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:10px;
+
+}
+
+.photo-footer span{
+
+    font-size:13px;
+
+    color:#64748b;
+
+}
+
+.photo-footer button{
+
+    width:36px;
+
+    height:36px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.photo-footer button:hover{
+
+    transform:scale(1.1);
+
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty{
+
+    text-align:center;
+
+    padding:50px 20px;
+
+    color:#64748b;
+
+}
+
+.empty i{
+
+    font-size:70px;
+
+    color:#cbd5e1;
+
+    margin-bottom:15px;
+
+}
+
+.empty h3{
+
+    margin-bottom:8px;
+
+}
+
+/* ==========================================
+   BOTTOM NAVIGATION
+========================================== */
+
+.bottom-nav{
+
+    position:fixed;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:12px 0;
+
+    box-shadow:0 -5px 20px rgba(0,0,0,.08);
+
+    z-index:1000;
+
+}
+
+.bottom-nav a{
+
+    text-decoration:none;
+
+    color:#64748b;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.bottom-nav a i{
+
+    font-size:22px;
+
+    margin-bottom:5px;
+
+}
+
+.bottom-nav a.active{
+
+    color:#2563eb;
+
+}
+
+.bottom-nav a:hover{
+
+    color:#2563eb;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2ff;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.stats{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.photo-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.profile h2{
+
+    font-size:18px;
+
+}
+
+.profile p{
+
+    font-size:13px;
+
+}
+
+.card h2{
+
+    font-size:28px;
+
+}
+
+.section-title h3{
+
+    font-size:20px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.header{
+
+    padding:18px;
+
+}
+
+.profile-icon{
+
+    width:50px;
+
+    height:50px;
+
+    font-size:22px;
+
+}
+
+.search-box{
+
+    margin:15px;
+
+}
+
+.stats{
+
+    padding:0 15px;
+
+    gap:12px;
+
+}
+
+.categories{
+
+    margin:25px 15px;
+
+}
+
+.latest{
+
+    margin:25px 15px;
+
+}
+
+.bottom-nav a span{
+
+    font-size:11px;
+
+}
+
+}

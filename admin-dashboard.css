@@ -1,0 +1,868 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#eef5ff;
+
+    color:#1e293b;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+
+    height:80px;
+
+    padding:12px 20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    box-shadow:0 8px 20px rgba(37,99,235,.25);
+
+}
+
+/* ==========================================
+   ADMIN PROFILE
+========================================== */
+
+.admin-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.profile-box{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    background:#fff;
+
+    border:3px solid rgba(255,255,255,.4);
+
+    transition:.3s;
+
+}
+
+.profile-box:hover{
+
+    transform:scale(1.05);
+
+}
+
+.profile-box img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.admin-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.admin-info h2{
+
+    color:#fff;
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+.admin-info p{
+
+    color:#dbeafe;
+
+    font-size:13px;
+
+    margin-top:2px;
+
+}
+
+/* ==========================================
+   RIGHT ICON
+========================================== */
+
+.header-icon{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.15);
+
+    color:#fff;
+
+    font-size:22px;
+
+}
+
+/* ==========================================
+   DASHBOARD
+========================================== */
+
+.dashboard{
+
+    max-width:1250px;
+
+    margin:25px auto;
+
+    padding:20px;
+
+}
+
+/* ==========================================
+   WELCOME CARD
+========================================== */
+
+.welcome-card{
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+    color:#fff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 20px 45px rgba(37,99,235,.28);
+
+    margin-bottom:30px;
+
+    transition:.35s;
+
+}
+
+.welcome-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 25px 55px rgba(37,99,235,.35);
+
+}
+
+.welcome-card h1{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    margin-bottom:12px;
+
+}
+
+.welcome-card p{
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    opacity:.95;
+
+    max-width:650px;
+
+}
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:22px;
+
+}
+
+.stat-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:28px 22px;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.14);
+
+}
+
+.stat-card i{
+
+    width:78px;
+
+    height:78px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#eef4ff;
+
+    color:#2563eb;
+
+    font-size:34px;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+}
+
+.stat-card:hover i{
+
+    transform:rotate(10deg) scale(1.08);
+
+}
+
+.stat-card h2{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    color:#111827;
+
+    margin-bottom:8px;
+
+}
+
+.stat-card p{
+
+    color:#64748b;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+/* ==========================================
+   MENU
+========================================== */
+
+.menu{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:24px;
+
+    margin-top:35px;
+
+}
+
+.card{
+
+    position:relative;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:30px 22px;
+
+    text-decoration:none;
+
+    color:#111827;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(15,23,42,.08);
+
+    transition:all .35s ease;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 50px rgba(15,23,42,.15);
+
+}
+
+.card:hover .icon{
+
+    transform:rotate(10deg) scale(1.12);
+
+}
+
+.icon{
+
+    width:82px;
+
+    height:82px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:34px;
+
+    color:#fff;
+
+    transition:.35s;
+
+}
+
+/* ==========================================
+   ICON COLORS
+========================================== */
+
+.blue{
+
+    background:linear-gradient(135deg,#2563eb,#60a5fa);
+
+}
+
+.green{
+
+    background:linear-gradient(135deg,#16a34a,#4ade80);
+
+}
+
+.orange{
+
+    background:linear-gradient(135deg,#f59e0b,#fbbf24);
+
+}
+
+.red{
+
+    background:linear-gradient(135deg,#ef4444,#fb7185);
+
+}
+
+.purple{
+
+    background:linear-gradient(135deg,#7c3aed,#a855f7);
+
+}
+
+/* ==========================================
+   CARD TEXT
+========================================== */
+
+.card h3{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:#64748b;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+}
+
+/* ==========================================
+   LOGOUT CARD
+========================================== */
+
+.logout-card::before{
+
+    background:linear-gradient(90deg,#ef4444,#fb7185);
+
+}
+
+.logout-card:hover{
+
+    box-shadow:0 25px 50px rgba(239,68,68,.25);
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer{
+
+    margin-top:50px;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    border-top:1px solid #dbeafe;
+
+    font-size:15px;
+
+}
+
+footer strong{
+
+    color:#2563eb;
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef5ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.welcome-card{
+
+    animation:fadeUp .6s ease;
+
+}
+
+.stat-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.card{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* ==========================================
+   FOCUS EFFECTS
+========================================== */
+
+.card:focus{
+
+    outline:none;
+
+    transform:translateY(-8px);
+
+}
+
+.profile-box:focus{
+
+    outline:none;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.header{
+
+    height:auto;
+
+    padding:15px;
+
+}
+
+.admin-profile{
+
+    gap:12px;
+
+}
+
+.profile-box{
+
+    width:50px;
+
+    height:50px;
+
+}
+
+.admin-info h2{
+
+    font-size:18px;
+
+}
+
+.admin-info p{
+
+    font-size:12px;
+
+}
+
+.header-icon{
+
+    width:42px;
+
+    height:42px;
+
+    font-size:20px;
+
+}
+
+.dashboard{
+
+    padding:15px;
+
+}
+
+.welcome-card{
+
+    padding:25px 20px;
+
+    text-align:center;
+
+}
+
+.welcome-card h1{
+
+    font-size:28px;
+
+}
+
+.welcome-card p{
+
+    font-size:14px;
+
+}
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+.menu{
+
+    grid-template-columns:1fr;
+
+}
+
+.stat-card{
+
+    padding:24px;
+
+}
+
+.card{
+
+    padding:25px 18px;
+
+}
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media(max-width:480px){
+
+.header{
+
+    padding:12px;
+
+}
+
+.profile-box{
+
+    width:45px;
+
+    height:45px;
+
+}
+
+.admin-info h2{
+
+    font-size:16px;
+
+}
+
+.admin-info p{
+
+    font-size:11px;
+
+}
+
+.header-icon{
+
+    width:38px;
+
+    height:38px;
+
+    font-size:18px;
+
+}
+
+.welcome-card h1{
+
+    font-size:24px;
+
+}
+
+.stat-card h2{
+
+    font-size:32px;
+
+}
+
+.icon{
+
+    width:70px;
+
+    height:70px;
+
+    font-size:28px;
+
+}
+
+.card h3{
+
+    font-size:20px;
+
+}
+
+.card p{
+
+    font-size:14px;
+
+}
+
+footer{
+
+    font-size:13px;
+
+    padding:20px;
+
+}
+
+}
+
+/* ======================================
+PROFILE VIEWER
+====================================== */
+
+.profile-viewer{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.92);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.profile-viewer img{
+
+    width:300px;
+
+    height:300px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #fff;
+
+}
+
+#closeProfileViewer{
+
+    position:absolute;
+
+    top:25px;
+
+    right:30px;
+
+    color:#fff;
+
+    font-size:40px;
+
+    cursor:pointer;
+
+}

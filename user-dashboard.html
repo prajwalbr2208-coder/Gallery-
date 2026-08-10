@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Dashboard</title>
+
+<link rel="stylesheet" href="user-dashboard.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+<div class="profile">
+
+<div class="profile-icon">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+<div>
+
+<h2>Welcome</h2>
+
+<p id="userMobile">Loading...</p>
+
+</div>
+
+</div>
+
+<a href="#" id="logoutBtn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+</a>
+
+</header>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search photos...">
+
+</div>
+
+<!-- Statistics -->
+
+<div class="stats">
+
+<div class="card">
+
+<i class="fa-solid fa-images"></i>
+
+<h2 id="totalPhotos">0</h2>
+
+<p>Total Photos</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-heart"></i>
+
+<h2 id="favoriteCount">0</h2>
+
+<p>Favorites</p>
+
+</div>
+
+</div>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<h3>Categories</h3>
+
+<div class="category-list">
+
+<button class="category-btn">🌿 Nature</button>
+
+<button class="category-btn">🚗 Cars</button>
+
+<button class="category-btn">🍔 Food</button>
+
+<button class="category-btn">✈️ Travel</button>
+
+<button class="category-btn">🐶 Animals</button>
+
+<button class="category-btn">💻 Technology</button>
+
+<button class="category-btn">📂 Other</button>
+
+</div>
+
+</section>
+
+<!-- Latest Photos -->
+
+<section class="latest">
+
+<div class="section-title">
+
+<h3>Latest Photos</h3>
+
+<a href="all-photos.html">View All</a>
+
+</div>
+
+<div id="latestPhotos" class="photo-grid">
+
+<!-- Photos will load here -->
+
+</div>
+
+</section>
+
+<!-- Bottom Navigation -->
+
+<nav class="bottom-nav">
+
+<a href="user-dashboard.html" class="active">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Home</span>
+
+</a>
+
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+<span>Favorites</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-solid fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</nav>
+
+<script type="module" src="user-dashboard.js"></script>
+
+</body>
+
+</html>

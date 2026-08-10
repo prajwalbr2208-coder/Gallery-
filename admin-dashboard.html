@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin-dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ==========================
+HEADER
+========================== -->
+
+<header class="header">
+
+<div class="admin-profile">
+
+<label for="profileInput" class="profile-box">
+
+<img
+id="profileImage"
+src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+alt="Profile">
+
+<input
+type="file"
+id="profileInput"
+accept="image/*"
+hidden>
+
+</label>
+
+<div class="admin-info">
+
+<h2>Administrator</h2>
+
+<p>Photo Gallery</p>
+
+</div>
+
+</div>
+
+<div class="header-icon">
+
+<i class="fa-solid fa-images"></i>
+
+</div>
+
+</header>
+
+<!-- ==========================
+DASHBOARD
+========================== -->
+
+<div class="dashboard">
+
+<!-- Welcome -->
+
+<div class="welcome-card">
+
+<h1>Welcome Back 👋</h1>
+
+<p>
+
+Manage your gallery, upload new photos,
+edit or delete existing photos, and monitor your application.
+
+</p>
+
+</div>
+
+<!-- Statistics -->
+
+<div class="stats">
+
+<div class="stat-card">
+
+<i class="fa-solid fa-image"></i>
+
+<h2 id="totalPhotos">0</h2>
+
+<p>Total Photos</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-eye"></i>
+
+<h2 id="totalViews">0</h2>
+
+<p>Total Views</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<h2 id="todayUploads">0</h2>
+
+<p>Today's Uploads</p>
+
+</div>
+
+</div>
+
+<!-- Quick Actions -->
+
+<div class="menu">
+
+<a href="upload.html" class="card">
+
+<div class="icon blue">
+
+<i class="fa-solid fa-cloud-arrow-up"></i>
+
+</div>
+
+<h3>Upload Photo</h3>
+
+<p>Upload a new photo</p>
+
+</a>
+
+<a href="admin-gallery.html" class="card">
+
+<div class="icon green">
+
+<i class="fa-solid fa-images"></i>
+
+</div>
+
+<h3>Admin Gallery</h3>
+
+<p>View, Edit & Delete Photos</p>
+
+</a>
+
+<a href="user-dashboard.html" class="card">
+
+<div class="icon purple">
+
+<i class="fa-solid fa-users"></i>
+
+</div>
+
+<h3>User Panel</h3>
+
+<p>Open User Dashboard</p>
+
+</a>
+
+<a href="settings.html" class="card">
+
+<div class="icon orange">
+
+<i class="fa-solid fa-gear"></i>
+
+</div>
+
+<h3>Settings</h3>
+
+<p>Application Settings</p>
+
+</a>
+
+<a href="#" class="card logout-card" id="logoutBtn">
+
+<div class="icon red">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+</div>
+
+<h3>Logout</h3>
+
+<p>Secure Logout</p>
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Profile Viewer -->
+
+<div id="profileViewer" class="profile-viewer">
+
+    <span id="closeProfileViewer">&times;</span>
+
+    <img id="viewerProfileImage">
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 Photo Gallery
+
+<br>
+
+Developed by <strong>Abhishek</strong>
+
+</p>
+
+</footer>
+
+<script type="module" src="admin-dashboard.js"></script>
+
+</body>
+
+</html>

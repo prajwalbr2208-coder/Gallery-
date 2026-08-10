@@ -1,0 +1,420 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f5f7ff;
+
+    color:#1e293b;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 20px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+.header h2{
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+.back-btn,
+.upload-btn{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    background:rgba(255,255,255,.15);
+
+    transition:.3s;
+
+}
+
+.back-btn:hover,
+.upload-btn:hover{
+
+    background:#fff;
+
+    color:#2563eb;
+
+}
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+.search-box{
+
+    margin:20px;
+
+    background:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:15px 18px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.search-box i{
+
+    color:#2563eb;
+
+    font-size:18px;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    padding-left:12px;
+
+    font-size:16px;
+
+}
+
+/* ==========================================
+   INFO CARD
+========================================== */
+
+.gallery-info{
+
+    margin:20px;
+
+}
+
+.info-card{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    color:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+}
+
+.info-card h3{
+
+    font-size:36px;
+
+}
+
+.info-card p{
+
+    margin-top:8px;
+
+    font-size:17px;
+
+}
+
+/* ==========================================
+   GALLERY
+========================================== */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+/* ==========================================
+   PHOTO CARD
+========================================== */
+
+.photo-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.photo-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.photo-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.photo-content{
+
+    padding:18px;
+
+}
+
+.photo-content h3{
+
+    font-size:20px;
+
+    margin-bottom:8px;
+
+}
+
+.photo-content p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+    margin-bottom:12px;
+
+}
+
+.category{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+.photo-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:15px;
+
+}
+
+.photo-footer span{
+
+    color:#64748b;
+
+    font-size:13px;
+
+}
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.actions button{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.view-btn{
+
+    background:#2563eb;
+
+}
+
+.edit-btn{
+
+    background:#f59e0b;
+
+}
+
+.delete-btn{
+
+    background:#ef4444;
+
+}
+
+.actions button:hover{
+
+    transform:scale(1.1);
+
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state{
+
+    display:none;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.empty-state i{
+
+    font-size:80px;
+
+    color:#cbd5e1;
+
+}
+
+.empty-state h2{
+
+    margin-top:20px;
+
+    color:#334155;
+
+}
+
+.empty-state p{
+
+    margin:12px 0 25px;
+
+    color:#64748b;
+
+}
+
+.empty-state a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:14px 25px;
+
+    border-radius:12px;
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.header h2{
+
+    font-size:20px;
+
+}
+
+.gallery{
+
+    grid-template-columns:1fr;
+
+}
+
+.photo-card img{
+
+    height:240px;
+
+}
+
+}

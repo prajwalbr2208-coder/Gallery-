@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>All Photos</title>
+
+<link rel="stylesheet" href="all-photos.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+<div class="header-left">
+
+<a href="user-dashboard.html" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+</a>
+
+<h2>All Photos</h2>
+
+</div>
+
+<div class="header-right">
+
+<span id="photoCount">0 Photos</span>
+
+</div>
+
+</header>
+
+<!-- Search -->
+
+<div class="search-container">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search photos...">
+
+</div>
+
+</div>
+
+<!-- Categories -->
+
+<div class="categories">
+
+<button class="category-btn active" data-category="all">
+
+All
+
+</button>
+
+<button class="category-btn" data-category="Nature">
+
+🌿 Nature
+
+</button>
+
+<button class="category-btn" data-category="Cars">
+
+🚗 Cars
+
+</button>
+
+<button class="category-btn" data-category="Food">
+
+🍔 Food
+
+</button>
+
+<button class="category-btn" data-category="Travel">
+
+✈️ Travel
+
+</button>
+
+<button class="category-btn" data-category="Animals">
+
+🐶 Animals
+
+</button>
+
+<button class="category-btn" data-category="Technology">
+
+💻 Technology
+
+</button>
+
+<button class="category-btn" data-category="Other">
+
+📂 Other
+
+</button>
+
+</div>
+
+<!-- Gallery -->
+
+<div id="gallery" class="gallery">
+
+<!-- Photos Load Here -->
+
+</div>
+
+<!-- Empty State -->
+
+<div id="emptyState" class="empty-state" style="display:none;">
+
+<i class="fa-solid fa-image"></i>
+
+<h2>No Photos Found</h2>
+
+<p>The admin hasn't uploaded any photos yet.</p>
+
+</div>
+
+<!-- Image Viewer -->
+
+<div id="viewer" class="viewer">
+
+<span id="closeViewer">&times;</span>
+
+<img id="viewerImage">
+
+<div class="viewer-info">
+
+<h3 id="viewerTitle"></h3>
+
+<p id="viewerDescription"></p>
+
+</div>
+
+</div>
+
+<script type="module" src="all-photos.js"></script>
+
+</body>
+
+</html>

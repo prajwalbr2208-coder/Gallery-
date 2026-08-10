@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Gallery</title>
+
+<link rel="stylesheet" href="gallery.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+<a href="admin-dashboard.html" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+</a>
+
+<h2>Photo Gallery</h2>
+
+<a href="upload.html" class="upload-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+</a>
+
+</header>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search photos...">
+
+</div>
+
+<!-- Statistics -->
+
+<div class="gallery-info">
+
+<div class="info-card">
+
+<h3 id="photoCount">0</h3>
+
+<p>Total Photos</p>
+
+</div>
+
+</div>
+
+<!-- Gallery -->
+
+<div id="gallery" class="gallery">
+
+<!-- Photos Loaded Here -->
+
+</div>
+
+<!-- Empty State -->
+
+<div id="emptyState" class="empty-state">
+
+<i class="fa-solid fa-image"></i>
+
+<h2>No Photos Found</h2>
+
+<p>Upload your first photo.</p>
+
+<a href="upload.html">
+
+Upload Photo
+
+</a>
+
+</div>
+
+<script type="module" src="gallery.js"></script>
+
+</body>
+
+</html>

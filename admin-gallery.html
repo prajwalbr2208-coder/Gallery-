@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Gallery</title>
+
+<link rel="stylesheet" href="admin-gallery.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+HEADER
+=========================== -->
+
+<header class="header">
+
+<div class="header-left">
+
+<a href="admin-dashboard.html" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+</a>
+
+<div>
+
+<h2>Admin Gallery</h2>
+
+<p>Manage Uploaded Photos</p>
+
+</div>
+
+</div>
+
+<div class="header-right">
+
+<div class="photo-count">
+
+<i class="fa-solid fa-images"></i>
+
+<span id="photoCount">0 Photos</span>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ===========================
+SEARCH
+=========================== -->
+
+<section class="search-section">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search by title, category...">
+
+</div>
+
+</section>
+
+<!-- ===========================
+CATEGORY FILTER
+=========================== -->
+
+<section class="category-section">
+
+<button class="category-btn active" data-category="all">
+
+All
+
+</button>
+
+<button class="category-btn" data-category="Nature">
+
+🌿 Nature
+
+</button>
+
+<button class="category-btn" data-category="Cars">
+
+🚗 Cars
+
+</button>
+
+<button class="category-btn" data-category="Food">
+
+🍔 Food
+
+</button>
+
+<button class="category-btn" data-category="Travel">
+
+✈️ Travel
+
+</button>
+
+<button class="category-btn" data-category="Animals">
+
+🐶 Animals
+
+</button>
+
+<button class="category-btn" data-category="Technology">
+
+💻 Technology
+
+</button>
+
+<button class="category-btn" data-category="Other">
+
+📁 Other
+
+</button>
+
+</section>
+
+<!-- ===========================
+PHOTO GALLERY
+=========================== -->
+
+<section>
+
+<div id="gallery" class="gallery">
+
+<!-- Photos Loaded Here -->
+
+</div>
+
+</section>
+
+<!-- ===========================
+EMPTY STATE
+=========================== -->
+
+<div id="emptyState" class="empty-state" style="display:none;">
+
+<i class="fa-solid fa-image"></i>
+
+<h2>No Photos Available</h2>
+
+<p>Upload your first photo to start your gallery.</p>
+
+<a href="upload.html" class="upload-btn">
+
+<i class="fa-solid fa-cloud-arrow-up"></i>
+
+Upload Photo
+
+</a>
+
+</div>
+
+<!-- ===========================
+IMAGE VIEWER
+=========================== -->
+
+<div id="viewer" class="viewer">
+
+<span id="closeViewer">&times;</span>
+
+<img id="viewerImage">
+
+<div class="viewer-info">
+
+<h3 id="viewerTitle"></h3>
+
+<p id="viewerDescription"></p>
+
+</div>
+
+</div>
+
+<!-- ===========================
+LOADING
+=========================== -->
+
+<div id="loading" class="loading" style="display:none;">
+
+<div class="loader"></div>
+
+<p>Loading Photos...</p>
+
+</div>
+
+<script type="module" src="admin-gallery.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Favorites</title>
+
+<link rel="stylesheet" href="favorites.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+<div class="header-left">
+
+<a href="user-dashboard.html" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+</a>
+
+<h2>Favorites</h2>
+
+</div>
+
+<div class="header-right">
+
+<span id="favoriteCount">0 Photos</span>
+
+</div>
+
+</header>
+
+<!-- Search -->
+
+<div class="search-container">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search favorite photos...">
+
+</div>
+
+</div>
+
+<!-- Favorite Gallery -->
+
+<div id="favoritesGallery" class="gallery">
+
+<!-- Favorite Photos -->
+
+</div>
+
+<!-- Empty -->
+
+<div id="emptyState" class="empty-state" style="display:none;">
+
+<i class="fa-solid fa-heart-crack"></i>
+
+<h2>No Favorite Photos</h2>
+
+<p>You haven't added any favorite photos yet.</p>
+
+</div>
+
+<!-- Image Viewer -->
+
+<div id="viewer" class="viewer">
+
+<span id="closeViewer">&times;</span>
+
+<img id="viewerImage">
+
+<div class="viewer-info">
+
+<h3 id="viewerTitle"></h3>
+
+<p id="viewerDescription"></p>
+
+</div>
+
+</div>
+
+<script type="module" src="favorites.js"></script>
+
+</body>
+
+</html>

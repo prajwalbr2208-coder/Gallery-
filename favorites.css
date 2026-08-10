@@ -1,0 +1,495 @@
+/* ======================================
+   GOOGLE FONT
+====================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ======================================
+   RESET
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#f5f7ff;
+
+    color:#1e293b;
+
+    min-height:100vh;
+
+}
+
+/* ======================================
+   HEADER
+====================================== */
+
+.header{
+
+    position:sticky;
+
+    top:0;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    z-index:1000;
+
+}
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.back-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:#fff;
+
+    color:#2563eb;
+
+}
+
+.header h2{
+
+    font-size:24px;
+
+}
+
+.header-right{
+
+    font-weight:600;
+
+}
+
+/* ======================================
+   SEARCH
+====================================== */
+
+.search-container{
+
+    padding:20px;
+
+}
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:15px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.search-box i{
+
+    color:#2563eb;
+
+    font-size:18px;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    margin-left:12px;
+
+    font-size:16px;
+
+}
+
+/* ======================================
+   GALLERY
+====================================== */
+
+.gallery{
+
+    padding:20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.photo-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.photo-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.photo-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    cursor:pointer;
+
+}
+
+.photo-info{
+
+    padding:15px;
+
+}
+
+.photo-info h3{
+
+    margin-bottom:10px;
+
+    font-size:18px;
+
+}
+
+.photo-info p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+    margin-bottom:12px;
+
+}
+
+.remove-btn{
+
+    width:100%;
+
+    border:none;
+
+    background:#ef4444;
+
+    color:#fff;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.remove-btn:hover{
+
+    background:#dc2626;
+
+}
+
+
+/* ======================================
+   EMPTY STATE
+====================================== */
+
+.empty-state{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    color:#64748b;
+
+}
+
+.empty-state i{
+
+    font-size:80px;
+
+    color:#cbd5e1;
+
+    margin-bottom:20px;
+
+}
+
+.empty-state h2{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+
+    color:#1e293b;
+
+}
+
+.empty-state p{
+
+    font-size:15px;
+
+}
+
+/* ======================================
+   IMAGE VIEWER
+====================================== */
+
+.viewer{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.92);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    padding:20px;
+
+    z-index:9999;
+
+}
+
+.viewer img{
+
+    max-width:95%;
+
+    max-height:75vh;
+
+    border-radius:15px;
+
+    animation:zoom .3s ease;
+
+}
+
+.viewer-info{
+
+    margin-top:20px;
+
+    color:#fff;
+
+    text-align:center;
+
+}
+
+.viewer-info h3{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+}
+
+.viewer-info p{
+
+    color:#d1d5db;
+
+}
+
+#closeViewer{
+
+    position:absolute;
+
+    top:20px;
+
+    right:25px;
+
+    font-size:40px;
+
+    color:#fff;
+
+    cursor:pointer;
+
+}
+
+/* ======================================
+   ANIMATION
+====================================== */
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.8);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ======================================
+   SCROLLBAR
+====================================== */
+
+::-webkit-scrollbar{
+
+    width:7px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media(max-width:768px){
+
+.gallery{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.photo-card img{
+
+    height:180px;
+
+}
+
+.header h2{
+
+    font-size:20px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.gallery{
+
+    grid-template-columns:1fr;
+
+}
+
+.photo-card img{
+
+    height:240px;
+
+}
+
+.search-container{
+
+    padding:15px;
+
+}
+
+.header{
+
+    padding:15px;
+
+}
+
+.viewer img{
+
+    max-height:65vh;
+
+}
+
+.viewer-info h3{
+
+    font-size:18px;
+
+}
+
+.viewer-info p{
+
+    font-size:14px;
+
+}
+
+}
