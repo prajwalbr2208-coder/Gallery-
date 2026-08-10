@@ -41,7 +41,7 @@ async function loginAdmin() {
         .value
         .trim();
 
-    if (username === "abhi" && password === "9900") {
+    if (username === "Prajju" && password === "2280") {
 
         localStorage.setItem("adminLoggedIn", "true");
 
